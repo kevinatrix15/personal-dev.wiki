@@ -7,5 +7,5 @@ Sections I'm considering include:
 * [Software tooling](https://github.com/kevinatrix15/personal-dev/wiki/Software-Tooling)
 * Software development best practices
 * GPU programming
-* GitHub
+* [GitHub] (https://github.com/kevinatrix15/personal-dev/wiki/GitHub)
 * Time management
