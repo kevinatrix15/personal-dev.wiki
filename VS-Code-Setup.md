@@ -8,6 +8,8 @@ Following [this guide](https://code.visualstudio.com/docs/cpp/cmake-linux)
 * Follow steps to configure the kit (e.g., compiler, etc.) and variant (e.g., Debug, Release, etc.).
 * Configure the project with `CMake: Configure` in the command palette
 * Build using `CMake: Build` or `Build` button from the Status Bar
+* Run code and debug
+
 
 
 
