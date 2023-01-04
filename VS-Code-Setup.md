@@ -10,6 +10,9 @@ Following [this guide](https://code.visualstudio.com/docs/cpp/cmake-linux)
 * Build using `CMake: Build` or `Build` button from the Status Bar
 * Run code and debug
 
+## Useful Extensions (C++)
+* [C/C++ Definition Generator](https://github.com/reignofwebber/vscode-c-cpp-definition-generator)- automatically generates definition from declaration
+
 
 
 
