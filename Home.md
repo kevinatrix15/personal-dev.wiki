@@ -9,3 +9,9 @@ Sections I'm considering include:
 * GPU programming
 * [GitHub] (https://github.com/kevinatrix15/personal-dev/wiki/GitHub)
 * Time management
+
+
+Future Study Topics:
+*[CPack with CMake](https://linuxhint.com/cmake-cpack-linux/)
+* CTest- how to configure testing with gtest
+* 
