@@ -3,4 +3,4 @@ Topics include:
 * VIM cheat sheet
 * VS Code setup
 * Source Trail
-* Remote dev environments
+* [Remote dev environments](https://github.com/kevinatrix15/personal-dev/wiki/Remote-Dev-Environments)
